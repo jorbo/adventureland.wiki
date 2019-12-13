@@ -11,3 +11,4 @@ handle_command = (command, args) => {
     }
 };
 ```
+*Note:* This removes the default implementation.
