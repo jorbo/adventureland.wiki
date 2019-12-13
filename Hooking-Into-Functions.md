@@ -5,7 +5,6 @@ on_cm = (from: string, data: any) => {
 };
 
 handle_command = (command, args) => {
-    game_log(`/${command}`)
     if(command === "clear"){
         clearGameLog();
     }
